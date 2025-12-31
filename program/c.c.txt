@@ -1,0 +1,33 @@
+Quadratic equations calculator
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    printf("ax^2 + bx + c = 0\n");
+
+    float a, b, c;
+    printf("a = ");
+    scanf("%f", &a);
+
+    printf("\nb = ");
+    scanf("%f", &b);
+
+    printf("\nc = ");
+    scanf("%f", &c);
+
+    float x1 = (-b + sqrt(b*b - 4*a*c)) / (2*a);
+    float x2 = (-b - sqrt(b*b - 4*a*c)) / (2*a);
+
+    if ((b*b - 4*a*c) >= 0 && a > 0)
+    {
+        printf("\nx1 = %.2f", x1);
+        printf("\nx2 = %.2f", x2);
+    }
+    else
+    {
+        printf("\nIt has imaginary roots");
+    }
+
+    return 0;
+}

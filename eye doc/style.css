@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+.a{
+    padding-left: 500px;
+}
+
+.menu {
+    background-color: #e6f2ff;
+    padding: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
+
+table {
+    background-color: #f9fcff;
+    border-radius: 5px;
+    
+}
+td{
+    border-radius: 10px;
+}
+
+th{
+    border-radius: 10px;
+}
+
+h2, h3 {
+    color: #003366;
+}
